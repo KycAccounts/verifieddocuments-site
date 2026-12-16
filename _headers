@@ -1,0 +1,21 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'self'; form-action 'none'; base-uri 'self'
+/styles.css
+  Cache-Control: public, max-age=3600
+# NOTE (2026-11-25): was max-age=31536000, immutable. That cached the
+# pre-dark-mode stylesheet in returning browsers for a year, so the
+# dark-mode toggle did nothing visible for them even after the CSS
+# was fixed server-side. 3600s lets CSS updates propagate within an
+# hour. The ?v=1 query on the stylesheet links busts already-cached
+# copies immediately. Do NOT restore immutable on styles.css.
+/favicon.svg
+  Cache-Control: public, max-age=31536000, immutable
+/logo.svg
+  Cache-Control: public, max-age=31536000, immutable
+/images/*
+  Cache-Control: public, max-age=31536000, immutable

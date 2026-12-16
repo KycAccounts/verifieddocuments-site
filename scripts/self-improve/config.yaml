@@ -1,0 +1,70 @@
+# verifieddocuments.shop — self-improvement system config
+site:
+  name: "Verified Documents"
+  domain: "verifieddocuments.shop"
+  base_url: "https://verifieddocuments.shop"
+  repo_owner: "KycAccounts"
+  repo_name: "verifieddocuments-site"
+  branch: "main"
+
+content:
+  telegram_handle: "@zvccshop1"
+  telegram_url: "https://t.me/zvccshop1"
+  expected_products: 8
+  expected_categories: 4
+  shared_og_image: "/images/og-image.svg"
+  logo_path: "/logo.svg"
+  favicon_path: "/favicon.svg"
+  indexnow_key_file: "5a3f7f5b843dfd258e06ae2e94431188b3099c490552b94bba0d4a481a8f6420.txt"
+
+limits:
+  title_max: 60
+  meta_min: 120
+  meta_max: 155
+  near_dup_token_diff: 2
+  min_inbound_links_per_product: 3
+  min_about_words: 60
+
+brands:
+  - Binance
+  - Coinbase
+  - Kraken
+  - Bybit
+  - OKX
+  - KuCoin
+  - PayPal
+  - Stripe
+  - Wise
+  - Payoneer
+  - Chase
+  - Barclays
+  - Revolut
+  - Mercury
+  - Venmo
+  - Skrill
+  - Chime
+
+forbidden_claims:
+  - "5-star"
+  - "testimonial"
+  - "customer review"
+  - "guarantee"
+  - "refund"
+  - "money back"
+
+safe_fixes:
+  - trim_title
+  - trim_meta
+  - dedupe_title_from_h1
+  - add_missing_og_image
+  - add_missing_twitter_card
+  - add_missing_favicon_link
+  - fix_jsonld_price_to_visible
+  - fix_account_account_grammar
+  - fix_missing_alt
+  - fix_broken_link_close_match
+  - refresh_sitemap_lastmod
+  - add_skip_link
+  - add_main_id
+  - add_nav_aria_label
+  - add_missing_sitemap_urls
