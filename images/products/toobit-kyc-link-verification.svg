@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<rect width="640" height="400" fill="hsl(189,45%,93%)"/>
+<rect x="60" y="45" width="430" height="310" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<rect x="90" y="75" width="150" height="26" rx="6" fill="hsl(189,60%,32%)"/>
+<rect x="90" y="120" width="261" height="14" rx="7" fill="#94a3b8"/><rect x="90" y="154" width="269" height="14" rx="7" fill="#94a3b8"/><rect x="90" y="188" width="197" height="14" rx="7" fill="#94a3b8"/><rect x="90" y="222" width="269" height="14" rx="7" fill="#94a3b8"/>
+<circle cx="505" cy="285" r="62" fill="#c9a227"/><circle cx="505" cy="285" r="46" fill="#f5de96"/>
+<path d="M482 287 l16 16 l30 -36" fill="none" stroke="#1e3a8a" stroke-width="8" stroke-linecap="round"/>
+<text x="275" y="330" font-family="Helvetica,Arial,sans-serif" font-size="30" font-weight="bold" fill="#1e3a8a" text-anchor="middle">T · $182</text>
+</svg>

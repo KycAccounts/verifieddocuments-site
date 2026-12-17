@@ -49,8 +49,8 @@ DEFAULT_CONFIG = {
     "limits": {"title_max": 60, "meta_min": 120, "meta_max": 155,
                "near_dup_token_diff": 2, "min_inbound_links_per_product": 3,
                "min_about_words": 60},
-    "brands": ["Binance", "Coinbase", "Kraken", "Bybit", "OKX", "KuCoin",
-               "PayPal", "Stripe", "Wise", "Payoneer", "Chase", "Barclays",
+    # Brand exception 17 Dec 2026: exchange names allowed (owner order)
+    "brands": ["PayPal", "Stripe", "Wise", "Payoneer", "Chase", "Barclays",
                "Revolut", "Mercury"],
     "forbidden_claims": ["5-star", "testimonial", "customer review",
                          "guarantee", "refund", "money back"],
@@ -192,7 +192,8 @@ def collect_pages(root: Path) -> list[Path]:
     # inject HTML into it and corrupt Search Console verification).
     pages = sorted(p for p in root.rglob("*.html")
                    if ".git" not in p.parts and "scripts" not in p.parts
-                   and not (p.parent == root and p.name.startswith("google")))
+                   and not (p.parent == root and p.name.startswith("google"))
+                   and not (p.parent == root and p.name == "404.html"))  # error page, not indexable
     return pages
 
 
